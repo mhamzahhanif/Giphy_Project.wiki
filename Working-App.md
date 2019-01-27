@@ -1,0 +1,1 @@
+![workingApp](https://github.com/mhamzahhanif/Giphy_Project/blob/master/assets/images/workingApp.PNG)
